@@ -1,23 +1,43 @@
 [
   {
-    "slug": "apple_homepod_mini_2_product_red_images-news-75687",
-    "url": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php",
+    "slug": "report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686",
+    "url": "https://www.gsmarena.com/report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686.php",
     "date": "28 November 2026",
-    "fetched_at": "2026-11-28T17:53:00.615673+00:00",
+    "fetched_at": "2026-11-28T23:09:17.223997+00:00",
     "status": "ok",
     "retries": 0,
     "last_error": "",
-    "content_hash": "45b92d5f302c4002a9ae502fb99c992ef2537fc0d1dfa574a01e0be8f6b7ebec"
+    "content_hash": "8fe8ab5bcb61367aef70f1bf6552e35820f28a70ea1db5f28fdafa3396ccea62"
   },
   {
-    "slug": "deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674",
-    "url": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674.php",
+    "slug": "deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673",
+    "url": "https://www.gsmarena.com/deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673.php",
     "date": "28 November 2026",
-    "fetched_at": "2026-11-28T17:52:36.310412+00:00",
+    "fetched_at": "2026-11-28T23:08:58.879889+00:00",
     "status": "ok",
     "retries": 0,
     "last_error": "",
-    "content_hash": "5f9dbc0da6037ff4a64345cc4b9893838f273c3c53d35711aae7483c49445424"
+    "content_hash": "f451f13065cacf094c8f6d5f31778b4c133411616ff1d204b27605648c90cb70"
+  },
+  {
+    "content_hash": "45b92d5f302c4002a9ae502fb99c992ef2537fc0d1dfa574a01e0be8f6b7ebec",
+    "date": "28 November 2026",
+    "fetched_at": "2026-11-28T17:53:00.615673+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "apple_homepod_mini_2_product_red_images-news-75687",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php"
+  },
+  {
+    "content_hash": "5f9dbc0da6037ff4a64345cc4b9893838f273c3c53d35711aae7483c49445424",
+    "date": "28 November 2026",
+    "fetched_at": "2026-11-28T17:52:36.310412+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674.php"
   },
   {
     "content_hash": "410f1649f42baf8f59e778bc607fada34fd3212c2000ffd255e170ff34560f94",
