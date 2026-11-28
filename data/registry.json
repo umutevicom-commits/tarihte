@@ -9989,6 +9989,16 @@
     "status": "ok",
     "url": "https://www.gsmarena.com/deal_the_poco_f9_ultra_is_on_sale_for_black_friday_with_discounts_up_to_25-news-75670.php"
   },
+  "75674": {
+    "content_hash": "5f9dbc0da6037ff4a64345cc4b9893838f273c3c53d35711aae7483c49445424",
+    "date": "28 November 2026",
+    "fetched_at": "2026-11-28T17:52:36.310412+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674.php"
+  },
   "75677": {
     "content_hash": "cc6c1a8aceafb00111690e2cec36e732ef577fb71c4e10b94f9c12f849c8d5f9",
     "date": "27 November 2026",
@@ -10018,5 +10028,15 @@
     "slug": "the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681",
     "status": "ok",
     "url": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php"
+  },
+  "75687": {
+    "content_hash": "45b92d5f302c4002a9ae502fb99c992ef2537fc0d1dfa574a01e0be8f6b7ebec",
+    "date": "28 November 2026",
+    "fetched_at": "2026-11-28T17:53:00.615673+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "apple_homepod_mini_2_product_red_images-news-75687",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php"
   }
 }
