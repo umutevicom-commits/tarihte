@@ -1,33 +1,63 @@
 [
   {
-    "slug": "deal_galaxy_s26_receives_a_big_price_cut_on_amazon_uk_for_black_friday-news-75676",
-    "url": "https://www.gsmarena.com/deal_galaxy_s26_receives_a_big_price_cut_on_amazon_uk_for_black_friday-news-75676.php",
+    "slug": "deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683",
+    "url": "https://www.gsmarena.com/deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683.php",
+    "date": "29 November 2026",
+    "fetched_at": "2026-11-29T22:24:40.817842+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "4ec8870f777a27cfe44577803bf49290e67956d49d29f568eec3a951a4704e8b"
+  },
+  {
+    "slug": "what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635",
+    "url": "https://www.gsmarena.com/what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635.php",
+    "date": "29 November 2026",
+    "fetched_at": "2026-11-29T22:23:41.964658+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "561356dd7fdf98792ae5b36979a414346b12642e19c00c76249acdde533bf77e"
+  },
+  {
+    "slug": "motorola_edge_70_neo_honor_700_series_arrive_week_48_in_review-news-75675",
+    "url": "https://www.gsmarena.com/motorola_edge_70_neo_honor_700_series_arrive_week_48_in_review-news-75675.php",
+    "date": "29 November 2026",
+    "fetched_at": "2026-11-29T22:22:49.465052+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "688e96a81bfeec8cf998d18b8545a38e64015a22024c31c8d87c43d80be6985d"
+  },
+  {
+    "content_hash": "ca0655420e6fa867c7a77c8f83c1c41d1fe6a3c964fc250be9bc1ae7e4bc1037",
     "date": "29 November 2026",
     "fetched_at": "2026-11-29T14:48:20.404347+00:00",
-    "status": "ok",
-    "retries": 0,
     "last_error": "",
-    "content_hash": "ca0655420e6fa867c7a77c8f83c1c41d1fe6a3c964fc250be9bc1ae7e4bc1037"
+    "retries": 0,
+    "slug": "deal_galaxy_s26_receives_a_big_price_cut_on_amazon_uk_for_black_friday-news-75676",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/deal_galaxy_s26_receives_a_big_price_cut_on_amazon_uk_for_black_friday-news-75676.php"
   },
   {
-    "slug": "weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658",
-    "url": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
+    "content_hash": "5beda4fb27f3be5a10fbf904a00fd768ddf140759799b670905e2ddff2585302",
     "date": "29 November 2026",
     "fetched_at": "2026-11-29T14:47:59.137624+00:00",
-    "status": "ok",
-    "retries": 0,
     "last_error": "",
-    "content_hash": "5beda4fb27f3be5a10fbf904a00fd768ddf140759799b670905e2ddff2585302"
+    "retries": 0,
+    "slug": "weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php"
   },
   {
-    "slug": "samsung_galaxy_a58s_chipset_leaks-news-75680",
-    "url": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php",
+    "content_hash": "2166a38799969859af6145d7ef713d849492c8e175d1ae060fe20e901150c305",
     "date": "29 November 2026",
     "fetched_at": "2026-11-29T14:47:42.023740+00:00",
-    "status": "ok",
-    "retries": 0,
     "last_error": "",
-    "content_hash": "2166a38799969859af6145d7ef713d849492c8e175d1ae060fe20e901150c305"
+    "retries": 0,
+    "slug": "samsung_galaxy_a58s_chipset_leaks-news-75680",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php"
   },
   {
     "content_hash": "b89606a2ecdbf033fee29f1bbaef76732b151c6fd7fa843b88efc5231753a21d",

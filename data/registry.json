@@ -9739,6 +9739,16 @@
     "status": "ok",
     "url": "https://www.gsmarena.com/redmi_note_18_5g_has_seemingly_been_certified_heres_its_charging_speed-news-75634.php"
   },
+  "75635": {
+    "content_hash": "561356dd7fdf98792ae5b36979a414346b12642e19c00c76249acdde533bf77e",
+    "date": "29 November 2026",
+    "fetched_at": "2026-11-29T22:23:41.964658+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635.php"
+  },
   "75636": {
     "content_hash": "b72cbf1f55b7d4346b73078ed2f4f6ea919cb9f1646d0b191a4cc529ee04bda9",
     "date": "25 November 2026",
@@ -10019,6 +10029,16 @@
     "status": "ok",
     "url": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674.php"
   },
+  "75675": {
+    "content_hash": "688e96a81bfeec8cf998d18b8545a38e64015a22024c31c8d87c43d80be6985d",
+    "date": "29 November 2026",
+    "fetched_at": "2026-11-29T22:22:49.465052+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "motorola_edge_70_neo_honor_700_series_arrive_week_48_in_review-news-75675",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/motorola_edge_70_neo_honor_700_series_arrive_week_48_in_review-news-75675.php"
+  },
   "75676": {
     "content_hash": "ca0655420e6fa867c7a77c8f83c1c41d1fe6a3c964fc250be9bc1ae7e4bc1037",
     "date": "29 November 2026",
@@ -10068,6 +10088,16 @@
     "slug": "the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681",
     "status": "ok",
     "url": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php"
+  },
+  "75683": {
+    "content_hash": "4ec8870f777a27cfe44577803bf49290e67956d49d29f568eec3a951a4704e8b",
+    "date": "29 November 2026",
+    "fetched_at": "2026-11-29T22:24:40.817842+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683.php"
   },
   "75684": {
     "content_hash": "95ad0c0e22bb0dd0b66ba0472d1cea31ca63026b8f492f752376201d46c149b7",
