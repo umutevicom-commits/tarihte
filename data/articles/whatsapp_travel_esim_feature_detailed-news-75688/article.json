@@ -1,0 +1,53 @@
+{
+  "url": "https://www.gsmarena.com/whatsapp_travel_esim_feature_detailed-news-75688.php",
+  "slug": "whatsapp_travel_esim_feature_detailed-news-75688",
+  "title": "More details about WhatsApp's Travel eSIM feature surface",
+  "news_id": "75688",
+  "date": "30 November 2026",
+  "author": "Sagar",
+  "tags": [
+    "Featured",
+    "WhatsApp",
+    "Android",
+    "iOS",
+    "Apps",
+    "Online services",
+    "Social networks"
+  ],
+  "body_paragraphs": [
+    "WhatsApp recently announced its Travel eSIM feature to make it easier for users to buy and install an eSIM while traveling internationally. WhatsApp hasn't detailed the process yet, but thanks to WABetaInfo, we now have a better idea of how the feature will work ahead of its rollout.",
+    "WABetaInfo reports that users will find the Travel eSIM option in WhatsApp's Account menu. They can enter their destination name in the search bar or select it from the list provided by WhatsApp, which can be filtered by Popular, Countries, Regional, and Global.",
+    "After selecting a destination, a pop-up will confirm that your WhatsApp account and number remain the same after installing the eSIM purchased via WhatsApp. The pop-up will have a \"See data plans\" button; tap it to see the list of available data plans.",
+    "Users will see data plans with unlimited and fixed data, listed with the data amount, validity period, and price. Select the plan you want, then tap the \"Buy plan\" button.",
+    "WABetaInfo hasn't mentioned how payments are handled, but after you've paid, you'll see a summary screen showing your destination, the plan you chose, and its price. Tap the \"Install eSIM\" button to install the eSIM. WhatsApp recommends connecting to a Wi-Fi network and keeping the app open until the installation is complete.",
+    "Once the eSIM is installed, you'll see \"Travel eSIM installed\" on the screen and a \"Close\" button at the bottom. WhatsApp recommends activating the installed eSIM when you reach your destination so the purchased data plan gets activated at the right time.",
+    "It's worth noting that the data plan prices shown in the screenshot above are placeholders, as they don't reflect the final plans. WhatsApp said it's working with eSIM providers and telcos, including Reliance Jio, Smart Axiata, Smart Communications, Verizon, and others, for the Travel eSIM feature, which will roll out in select countries soon."
+  ],
+  "images": [
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/whatsapp_travel_esim_feature_detailed-news-75688/immaculate_001.jpg",
+      "alt": "Data plan prices are placeholders and don't reflect the final plans"
+    }
+  ],
+  "videos": [],
+  "fetched_at": "2026-11-30T05:19:48.193879+00:00",
+  "title_tr": "WhatsApp'ın Seyahat eSIM özelliği hakkında daha fazla ayrıntı ortaya çıktı",
+  "body_paragraphs_tr": [
+    "WhatsApp kısa süre önce, kullanıcıların yurt dışına seyahat ederken bir eSIM satın almalarını ve kurmalarını kolaylaştırmak için Seyahat eSIM özelliğini duyurdu. WhatsApp henüz süreci ayrıntılı olarak açıklamadı ancak WABetaInfo sayesinde artık özelliğin kullanıma sunulmadan önce nasıl çalışacağına dair daha iyi bir fikrimiz var.",
+    "WABetaInfo, kullanıcıların WhatsApp'ın Hesap menüsünde Seyahat eSIM seçeneğini bulacaklarını bildiriyor. Varış noktalarının adını arama çubuğuna girebilir veya WhatsApp tarafından sağlanan ve Popüler, Ülkeler, Bölgesel ve Küresel olarak filtrelenebilen listeden seçebilirler.",
+    "Bir varış noktası seçtikten sonra, WhatsApp üzerinden satın alınan eSIM'i yükledikten sonra WhatsApp hesabınızın ve numaranızın aynı kalacağını onaylayan bir açılır pencere görünecektir. Açılır pencerede \"Veri planlarını görüntüle\" düğmesi olacaktır; mevcut veri planlarının listesini görmek için bu düğmeye dokunun.",
+    "Kullanıcılar, veri miktarı, geçerlilik süresi ve fiyatla birlikte listelenen sınırsız ve sabit verili veri planlarını görecektir. İstediğiniz paketi seçin, ardından \"Paketi satın al\" düğmesine dokunun.",
+    "WABetaInfo ödemelerin nasıl yapıldığından bahsetmemiştir ancak ödeme yaptıktan sonra varış noktanızı, seçtiğiniz planı ve fiyatını gösteren bir özet ekranı göreceksiniz. eSIM'i yüklemek için \"eSIM'i yükle\" düğmesine dokunun. WhatsApp, bir Wi-Fi ağına bağlanmanızı ve kurulum tamamlanana kadar uygulamayı açık tutmanızı önerir.",
+    "eSIM yüklendikten sonra ekranda \"Seyahat eSIM'i yüklendi\" yazısını ve altta \"Kapat\" düğmesini göreceksiniz. WhatsApp, satın alınan veri planının doğru zamanda etkinleştirilmesi için yüklü eSIM'i varış noktanıza ulaştığınızda etkinleştirmenizi önerir.",
+    "Yukarıdaki ekran görüntüsünde gösterilen veri planı fiyatlarının nihai planları yansıtmadığı için geçici olduğunu belirtmekte fayda var. WhatsApp, yakında belirli ülkelerde kullanıma sunulacak olan Seyahat eSIM özelliği için Reliance Jio, Smart Axiata, Smart Communications, Verizon ve diğerleri dâhil olmak üzere eSIM sağlayıcıları ve telekomünikasyon şirketleriyle birlikte çalıştığını açıkladı."
+  ],
+  "tags_tr": [
+    "Öne Çıkanlar",
+    "WhatsApp",
+    "Android",
+    "iOS",
+    "Uygulamalar",
+    "Online Hizmetler",
+    "Sosyal ağlar"
+  ]
+}
