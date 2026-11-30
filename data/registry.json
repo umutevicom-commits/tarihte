@@ -7979,6 +7979,16 @@
     "status": "ok",
     "url": "https://www.gsmarena.com/sony_brings_back_the_original_walkman_headphones_with_usbc-news-75372.php"
   },
+  "75373": {
+    "content_hash": "af99338c5c6821cc4d202de80ca0a2e712ee287f4e11f94d7a0f519221a5aae6",
+    "date": "30 November 2026",
+    "fetched_at": "2026-11-30T17:55:44.237441+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "pixel_11_vs_pixel_10_battery_camera_price_compared-news-75373",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/pixel_11_vs_pixel_10_battery_camera_price_compared-news-75373.php"
+  },
   "75375": {
     "content_hash": "1cd42f3d81836cd6ace018ced2272c1fb469654abfcd62c0e2661f6e7019c8ee",
     "date": "06 November 2026",
@@ -10148,5 +10158,85 @@
     "slug": "whatsapp_travel_esim_feature_detailed-news-75688",
     "status": "ok",
     "url": "https://www.gsmarena.com/whatsapp_travel_esim_feature_detailed-news-75688.php"
+  },
+  "75690": {
+    "content_hash": "0d384fe080cf7ffc589ec653bf4fd8e9d77910d25acb520c93246150dcd2050d",
+    "date": "30 November 2026",
+    "fetched_at": "2026-11-30T17:55:29.596125+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "galaxy_s27_ultra_and_s27_pro_could_get_upgraded_front_camera_open_gate_video_recording-news-75690",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_s27_pro_could_get_upgraded_front_camera_open_gate_video_recording-news-75690.php"
+  },
+  "75691": {
+    "content_hash": "eed91a98e5b20dfa889c0425646c0a056b44972381060ca74ad378caa95a010b",
+    "date": "30 November 2026",
+    "fetched_at": "2026-11-30T17:55:10.631830+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691.php"
+  },
+  "75692": {
+    "content_hash": "52262fbf5f1c05b4588fd7101f1305bfa3e71415bcfcaecc284ca2c561e8ec5f",
+    "date": "30 November 2026",
+    "fetched_at": "2026-11-30T17:54:56.143511+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692.php"
+  },
+  "75693": {
+    "content_hash": "ca62674d34624efbcc43cb22893418d5999e0126dba9f19fe8f47af14fb0d0c1",
+    "date": "30 November 2026",
+    "fetched_at": "2026-11-30T17:54:42.636832+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php"
+  },
+  "75696": {
+    "content_hash": "c2afd63d9230dabd976b865d244c631bf8e37c6623d73f05a1990126f1f969b7",
+    "date": "30 November 2026",
+    "fetched_at": "2026-11-30T17:54:04.285089+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "new_leak_says_vivo_x500_ultra_will_use_a_1_112inch_telephoto_sensor-news-75696",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/new_leak_says_vivo_x500_ultra_will_use_a_1_112inch_telephoto_sensor-news-75696.php"
+  },
+  "75697": {
+    "content_hash": "812b10055711620269a1c74501b9a50208bd17e7a5f58d141b649cf770d98ee0",
+    "date": "30 November 2026",
+    "fetched_at": "2026-11-30T17:54:20.822698+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "deals_black_friday_week_is_ending_heres_your_last_shot_at_amazons_best_smartphone_deals-news-75697",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/deals_black_friday_week_is_ending_heres_your_last_shot_at_amazons_best_smartphone_deals-news-75697.php"
+  },
+  "75699": {
+    "content_hash": "bf3d2b66001c1a4c68fc0ffeb30100f2c4da0615577009fa7f02c1bd04978ca7",
+    "date": "30 November 2026",
+    "fetched_at": "2026-11-30T17:53:31.935253+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "deals_amazons_black_friday_deals_are_ending_but_you_still_have_time_to_pick_up_a_new_phone-news-75699",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/deals_amazons_black_friday_deals_are_ending_but_you_still_have_time_to_pick_up_a_new_phone-news-75699.php"
+  },
+  "75702": {
+    "content_hash": "87ad68bdd1878ab9f48a84549d0ea54943a49ea3341915dba6f3a8b75c40f5b6",
+    "date": "30 November 2026",
+    "fetched_at": "2026-11-30T17:53:01.144941+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "apple_introduces_new_product_red_device_lineup_-news-75702",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/apple_introduces_new_product_red_device_lineup_-news-75702.php"
   }
 }

@@ -1,0 +1,45 @@
+{
+  "url": "https://www.gsmarena.com/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691.php",
+  "slug": "qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691",
+  "title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship",
+  "news_id": "75691",
+  "date": "30 November 2026",
+  "author": "Prasad",
+  "tags": [
+    "Featured",
+    "Qualcomm",
+    "Mobile hardware"
+  ],
+  "body_paragraphs": [
+    "Qualcomm may be making critical changes to its next year's flagship chip amidst memory shortages. According to Notebookcheck, Qualcomm may be skipping LPDDR6 memory support in favor of the older LPDDR5X.",
+    "The information comes courtesy of a tipster, who suggests the next generation Qualcomm Snapdragon flagship chip, model number SM8A75, as well as its variants, will be LPDDR5X 5.3GHz only.",
+    "This is in contrast to the current flagship, the Snapdragon 8 Elite Extreme Gen 6, more conveniently known as SM8975, which offers two configurations to OEMs, which include the LPDDR5X configuration as well as the newer LPDDR6 configuration.",
+    "LPDDR6 has obvious improvements over the predecessor LPDDR5X thanks to its wider 96-bit wide memory bus (compared to 64-bit on the 5x generation), which gives it higher 113.8GB/s memory bandwidth compared to 84.8GB/s.",
+    "Due to the current memory shortages, the number of devices actually using the LPDDR6 configuration is actually just one, the Xiaomi 18 Fold, and the list is not expected to grow substantially any time soon. As such, it does make some sense for Qualcomm to make this decision, as it's possible that memory prices may never drop below viable levels within the expected life cycle of SM8A75.",
+    "Then again, as Notebookcheck mentions, Apple continues to use LPDDR5X but with an increased bus size of 96-bits. This allows it to reach similar memory bandwidth as LPDDR6, something Qualcomm is seemingly not doing.",
+    "With all that said, this information comes from the ES1 and ES2 engineering samples, so things may change before final release sometime towards the end of next year."
+  ],
+  "images": [
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691/immaculate_001.jpg",
+      "alt": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship"
+    }
+  ],
+  "videos": [],
+  "fetched_at": "2026-11-30T17:55:10.631830+00:00",
+  "title_tr": "Qualcomm'un bir sonraki Snapdragon amiral gemisinde LPDDR6 desteğini kaldıracağı bildiriliyor",
+  "body_paragraphs_tr": [
+    "Qualcomm, bellek sıkıntısı nedeniyle gelecek yılın amiral gemisi çipinde kritik değişiklikler yapabilir. Notebookcheck'e göre Qualcomm, LPDDR6 bellek desteğini atlayarak daha eski olan LPDDR5X'i tercih edebilir.",
+    "Bilgiler, yeni nesil Qualcomm Snapdragon amiral gemisi çipinin (model numarası SM8A75) ve varyantlarının yalnızca LPDDR5X 5,3 GHz olacağını öne süren bir bilgi sızdırıcısından geliyor.",
+    "Bu durum, OEM'lere LPDDR5X yapılandırmasının yanı sıra daha yeni LPDDR6 yapılandırmasını da içeren iki yapılandırma sunan ve şu anki amiral gemisi olan Snapdragon 8 Elite Extreme Gen 6'nın (daha yaygın adıyla SM8975) aksine bir durumdur.",
+    "LPDDR6, 5x neslindeki 64 bite kıyasla daha geniş 96 bitlik bellek veri yolu sayesinde selefi LPDDR5X'e göre belirgin iyileştirmelere sahiptir ve bu da 84,8 GB/sn'ye kıyasla 113,8 GB/sn'lik daha yüksek bellek bant genişliği sağlar.",
+    "Mevcut bellek sıkıntısı nedeniyle LPDDR6 yapılandırmasını gerçekten kullanan cihaz sayısı aslında sadece bir tane, Xiaomi 18 Fold ve bu listenin yakın gelecekte önemli ölçüde büyümesi beklenmiyor. Bu nedenle Qualcomm'un bu kararı alması mantıklıdır, çünkü bellek fiyatlarının SM8A75'in beklenen kullanım ömrü içinde makul seviyelerin altına asla düşmeme ihtimali vardır.",
+    "Öte yandan, Notebookcheck'in de belirttiği gibi Apple, LPDDR5X'i kullanmaya devam ediyor ancak veri yolu genişliğini 96 bite çıkarmış durumda. Bu da LPDDR6 ile benzer bir bellek bant genişliğine ulaşmasını sağlıyor; Qualcomm'un görünüşe göre yapmadığı bir şey.",
+    "Tüm bunlar söylenmişken, bu bilgiler ES1 ve ES2 mühendislik örneklerinden geliyor, bu nedenle önümüzdeki yılın sonlarına doğru nihai sürümden önce bazı şeyler değişebilir."
+  ],
+  "tags_tr": [
+    "Öne Çıkanlar",
+    "Qualcomm",
+    "Mobil donanım"
+  ]
+}
