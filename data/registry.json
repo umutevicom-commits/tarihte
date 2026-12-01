@@ -10199,6 +10199,16 @@
     "status": "ok",
     "url": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php"
   },
+  "75694": {
+    "content_hash": "400e27e76764dc7c1637f3d369f3eef1d26b0acadb12627e20cbd879d1df5645",
+    "date": "01 December 2026",
+    "fetched_at": "2026-12-01T08:13:51.899007+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "honor_is_bringing_back_the_variable_aperture_to_upcoming_magic_v7_before_the_magic10_series-news-75694",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/honor_is_bringing_back_the_variable_aperture_to_upcoming_magic_v7_before_the_magic10_series-news-75694.php"
+  },
   "75696": {
     "content_hash": "c2afd63d9230dabd976b865d244c631bf8e37c6623d73f05a1990126f1f969b7",
     "date": "30 November 2026",
@@ -10238,5 +10248,45 @@
     "slug": "apple_introduces_new_product_red_device_lineup_-news-75702",
     "status": "ok",
     "url": "https://www.gsmarena.com/apple_introduces_new_product_red_device_lineup_-news-75702.php"
+  },
+  "75704": {
+    "content_hash": "e695bd7aba31840675418d68e55ec88488f0cbf2222b08542ef9117624bb7cfd",
+    "date": "01 December 2026",
+    "fetched_at": "2026-12-01T08:14:09.384101+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "samsung_galaxy_a18_5g_certification_reveals_its_charging_speed-news-75704",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certification_reveals_its_charging_speed-news-75704.php"
+  },
+  "75708": {
+    "content_hash": "f04841020c89365812b350b9a8477fc0c6849f4dadcc82faeb77cd013a355624",
+    "date": "01 December 2026",
+    "fetched_at": "2026-12-01T08:13:33.386372+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "vivo_x500_e_listed_online_complete_specs_and_design_revealed-news-75708",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/vivo_x500_e_listed_online_complete_specs_and_design_revealed-news-75708.php"
+  },
+  "75709": {
+    "content_hash": "61c8465e7745d1f7d60cc2ccc410e6db3f753106278a8117755154ecdb48d56e",
+    "date": "01 December 2026",
+    "fetched_at": "2026-12-01T08:12:45.582047+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709.php"
+  },
+  "75711": {
+    "content_hash": "6db883f600ee0a28a727fa3ecadc2c23cb0b673f424fa633a908ee7544b3e793",
+    "date": "01 December 2026",
+    "fetched_at": "2026-12-01T08:13:06.255749+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "reallife_images_of_the_motorola_razr_flex_have_leaked-news-75711",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/reallife_images_of_the_motorola_razr_flex_have_leaked-news-75711.php"
   }
 }
