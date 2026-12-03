@@ -1,23 +1,83 @@
 [
   {
-    "slug": "hulu__live_tv_and_premium_addons_are_coming_to_disney-news-75727",
-    "url": "https://www.gsmarena.com/hulu__live_tv_and_premium_addons_are_coming_to_disney-news-75727.php",
-    "date": "02 December 2026",
-    "fetched_at": "2026-12-02T07:25:11.904891+00:00",
+    "slug": "tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740",
+    "url": "https://www.gsmarena.com/tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740.php",
+    "date": "03 December 2026",
+    "fetched_at": "2026-12-03T09:40:35.389003+00:00",
     "status": "ok",
     "retries": 0,
     "last_error": "",
-    "content_hash": "03be532b6898a58660f02c0950c1d86bc9a32c2b8c2dfcc96638df8f5f9357c0"
+    "content_hash": "e0df8171a05c999b460611e886fe187905b4803f0094c8abdd90e43ade492280"
   },
   {
-    "slug": "iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729",
-    "url": "https://www.gsmarena.com/iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729.php",
-    "date": "02 December 2026",
-    "fetched_at": "2026-12-02T07:24:52.632876+00:00",
+    "slug": "vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739",
+    "url": "https://www.gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php",
+    "date": "03 December 2026",
+    "fetched_at": "2026-12-03T09:40:24.185777+00:00",
     "status": "ok",
     "retries": 0,
     "last_error": "",
-    "content_hash": "787e8fe7e309284d41870942f1ffd8489cea3b9457544364168f51664e02f45b"
+    "content_hash": "050f2a23e7a3993f96679a1b07686c88258d8c26415008f0b84c6a20dbb9bf79"
+  },
+  {
+    "slug": "more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742",
+    "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php",
+    "date": "03 December 2026",
+    "fetched_at": "2026-12-03T09:40:10.054659+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "7eebf0baa58ef6d2d4e8bf52e11a91c33415cb7517ee439f7116348439b4a209"
+  },
+  {
+    "slug": "google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747",
+    "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php",
+    "date": "03 December 2026",
+    "fetched_at": "2026-12-03T09:39:47.360746+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "ca396f25c8b961592a73540b7e390c25f2c673023729ce89e4d408b3feafc370"
+  },
+  {
+    "slug": "fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746",
+    "url": "https://www.gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php",
+    "date": "03 December 2026",
+    "fetched_at": "2026-12-03T09:39:31.954905+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "c9b659eea9be7cadc8f25731bf9ba9367d2f9be7d5751354055de708eb6a985e"
+  },
+  {
+    "slug": "vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748",
+    "url": "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748.php",
+    "date": "03 December 2026",
+    "fetched_at": "2026-12-03T09:38:53.925912+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "d42dd703bfcdc38758063798d4104eb44312c8e9ddcb0a4dbfe84d1c9c9432dd"
+  },
+  {
+    "content_hash": "03be532b6898a58660f02c0950c1d86bc9a32c2b8c2dfcc96638df8f5f9357c0",
+    "date": "02 December 2026",
+    "fetched_at": "2026-12-02T07:25:11.904891+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "hulu__live_tv_and_premium_addons_are_coming_to_disney-news-75727",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/hulu__live_tv_and_premium_addons_are_coming_to_disney-news-75727.php"
+  },
+  {
+    "content_hash": "787e8fe7e309284d41870942f1ffd8489cea3b9457544364168f51664e02f45b",
+    "date": "02 December 2026",
+    "fetched_at": "2026-12-02T07:24:52.632876+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729.php"
   },
   {
     "content_hash": "e695bd7aba31840675418d68e55ec88488f0cbf2222b08542ef9117624bb7cfd",

@@ -1,0 +1,53 @@
+{
+  "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php",
+  "slug": "google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747",
+  "title": "Google rolls out Gemini 4 Live with faster replies and live translation",
+  "news_id": "75747",
+  "date": "03 December 2026",
+  "author": "Vlad",
+  "tags": [
+    "Featured",
+    "Google",
+    "AI",
+    "Online services"
+  ],
+  "body_paragraphs": [
+    "Google has announced Gemini 4 Live and Gemini 4 Live Translate, building on Gemini 3.8 Live and Gemini 3.5 Live Translate. The company says the new models make real-time conversations and live speech translation feel more immediate, and both are starting to roll out today.",
+    "Gemini 4 Live cuts the time to first audio by over 3x compared to Gemini 3.8 Live, down to 0.39 seconds from over a second. Developers can also adjust its thinking level, keeping simple turns quick and turning up the reasoning for harder, multi-step tasks. When that background work is needed, the model acknowledges you right away and keeps the conversation moving while it finishes. It also adds proactive video for developers in Google AI Studio and in preview in the Gemini Live API - it can watch a live camera or screen feed and speak up when the scene changes.",
+    "Gemini 4 Live Translate cuts the initial wait nearly in half across more than 70 languages, from 3.20 seconds to 1.83 seconds. Google also says overall translation accuracy is higher, including on language pairs with very different sentence structures such as English and Hindi. Improved echo handling should make it more reliable when you're listening out loud, including on speakers and wearables.",
+    "Developers get more than 2,000 preset voices in Google AI Studio and the Gemini Live API, and custom voice replication is available to Tier 3 projects. In the Gemini app, Gemini 4 Live also brings new voices with local accents from the US, the UK, India, Indonesia, South Korea, and Brazil, which you can switch to in the voice picker.",
+    "Gemini 4 Live is already available in the Gemini app, and over the coming weeks it will also roll out in Search Live with on-screen visual responses generated in real time alongside the audio, like product comparisons, local results, or step-by-step instructions.",
+    "Gemini 4 Live Translate is rolling out globally in the Google Translate app on Android and iOS, where you can pair any headphones for it to work, and in Google Meet for eligible Google AI subscribers, with eligible Workspace customers to follow. Both models are also coming to Samsung's Intelligent Eyewear, which goes on sale on December 10 in the US and South Korea."
+  ],
+  "images": [
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747/immaculate_001.jpg",
+      "alt": "Google rolls out Gemini 4 Live with faster replies and live translation"
+    },
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747/immaculate_002.jpg",
+      "alt": "Google rolls out Gemini 4 Live with faster replies and live translation"
+    },
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747/immaculate_003.jpg",
+      "alt": "Google rolls out Gemini 4 Live with faster replies and live translation"
+    }
+  ],
+  "videos": [],
+  "fetched_at": "2026-12-03T09:39:47.360746+00:00",
+  "title_tr": "Google, daha hızlı yanıtlar ve canlı çeviri özelliğiyle Gemini 4 Live'ı kullanıma sunuyor",
+  "body_paragraphs_tr": [
+    "Google, Gemini 3.8 Live ve Gemini 3.5 Live Translate'in üzerine inşa edilen Gemini 4 Live ve Gemini 4 Live Translate'i duyurdu. Şirket, yeni modellerin gerçek zamanlı sohbetleri ve canlı konuşma çevirisini daha anlık hâle getirdiğini ve her ikisinin de bugün kullanıma sunulmaya başladığını söylüyor.",
+    "Gemini 4 Live, ilk sesin duyulma süresini Gemini 3.8 Live'a kıyasla 3 kattan fazla kısaltarak bir saniyenin üzerinde olan bu süreyi 0,39 saniyeye indiriyor. Geliştiriciler ayrıca düşünme düzeyini de ayarlayabilir; böylece basit dönüşler hızlı kalırken daha zor, çok adımlı görevler için akıl yürütme düzeyi artırılabilir. Bu arka plan çalışmasına ihtiyaç duyulduğunda model sizi hemen bilgilendirir ve çalışma tamamlanana kadar sohbeti sürdürür. Ayrıca Google AI Studio'da ve Gemini Live API'sinin ön izlemesinde geliştiriciler için proaktif video özelliği de ekliyor. Bu özellik, canlı bir kamera veya ekran akışını izleyebilir ve görüntü değiştiğinde konuşabilir.",
+    "Gemini 4 Live Translate, 70'ten fazla dilde ilk bekleme süresini 3,20 saniyeden 1,83 saniyeye düşürerek neredeyse yarıya indiriyor. Google ayrıca, İngilizce ve Hintçe gibi cümle yapıları çok farklı olan dil çiftleri dâhil olmak üzere genel çeviri doğruluğunun daha yüksek olduğunu belirtiyor. Geliştirilmiş yankı yönetimi, hoparlörler ve giyilebilir cihazlar dâhil olmak üzere sesli dinleme sırasında daha güvenilir olmasını sağlayacaktır.",
+    "Geliştiriciler, Google AI Studio ve Gemini Live API'sinde 2.000'den fazla önceden ayarlanmış sese erişebilir ve 3. Seviye projelerde özel ses çoğaltma özelliği kullanılabilir. Gemini uygulamasında Gemini 4 Live ayrıca ABD, Birleşik Krallık, Hindistan, Endonezya, Güney Kore ve Brezilya'dan yerel aksanlara sahip yeni sesler sunuyor. Bu seslere ses seçicide geçiş yapabilirsiniz.",
+    "Gemini 4 Live, Gemini uygulamasında hâlihazırda kullanıma sunulmuştur ve önümüzdeki haftalarda ürün karşılaştırmaları, yerel sonuçlar veya adım adım talimatlar gibi sesle birlikte gerçek zamanlı olarak oluşturulan görsel yanıtlarla birlikte Search Live'da da kullanıma sunulacaktır.",
+    "Gemini 4 Live Translate, Android ve iOS'taki Google Çeviri uygulamasında dünya çapında kullanıma sunuluyor. Bu uygulamada çalışması için herhangi bir kulaklığı eşleştirebilirsiniz. Ayrıca uygun Google AI aboneleri için Google Meet'te de kullanıma sunuluyor ve ardından uygun Workspace müşterileri de bu uygulamadan yararlanabilecek. Her iki model de 10 Aralık'ta ABD ve Güney Kore'de satışa sunulacak olan Samsung'un Akıllı Gözlüklerine de geliyor."
+  ],
+  "tags_tr": [
+    "Öne Çıkanlar",
+    "Google",
+    "AI",
+    "Online Hizmetler"
+  ]
+}
