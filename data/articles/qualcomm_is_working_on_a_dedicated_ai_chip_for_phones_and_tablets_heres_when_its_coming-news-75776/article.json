@@ -1,0 +1,41 @@
+{
+  "url": "https://www.gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php",
+  "slug": "qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776",
+  "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming",
+  "news_id": "75776",
+  "date": "04 December 2026",
+  "author": "Vlad",
+  "tags": [
+    "Featured",
+    "Qualcomm",
+    "Android"
+  ],
+  "body_paragraphs": [
+    "Qualcomm's Snapdragon 8 Elite Extreme Gen 6 chipset, which debuted in September, already puts a lot of emphasis on on-device AI. Now the company's CEO, Cristiano Amon, has revealed that Qualcomm will announce a dedicated AI coprocessor at Mobile World Congress in March.",
+    "Speaking at the UBS Global Technology and AI Conference earlier this week, Amon said the chip will work as a coprocessor for phones and tablets. He described it as a very small chip, small enough to sit in the palm of his hand, with High Bandwidth Compute (HBC), its own CPU so it can boot the HBC itself, and an unspecified AI accelerator. HBC is Qualcomm's method of stacking memory directly on the compute die so data doesn't have to travel too far, which should improve performance, efficiency, and latency.",
+    "Amon said Qualcomm built the chip because customers had been asking for one. He added that frontier AI companies have told him they will need to run 100-billion-parameter models on a phone form factor with all-day battery life by 2028. That's a customer request rather than a spec Qualcomm has attached to this chip, but it does give a sense of the scale it's aiming for.",
+    "For context, Qualcomm says the Snapdragon 8 Elite Extreme Gen 6 can already run Mixture of Experts models with 30 billion or more parameters. Amon also stressed that none of this takes anything away from the cloud, which he expects will keep growing. But he sees a future where AI agents run on and operate your phone for you, and suggested that the kind of AI orchestration work people now run on a Mac mini could eventually run on phones too.",
+    "Amon added that the same chip should also show up in robotics and industrial devices, as Qualcomm looks to scale HBC across the edge, cars, and the data center. We'll find out just how capable the phone version really is when Qualcomm unveils it in March."
+  ],
+  "images": [
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776/immaculate_001.jpg",
+      "alt": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming"
+    }
+  ],
+  "videos": [],
+  "fetched_at": "2026-12-04T16:33:04.552517+00:00",
+  "title_tr": "Qualcomm, telefonlar ve tabletler için özel bir yapay zekâ çipi üzerinde çalışıyor; işte ne zaman çıkacağı",
+  "body_paragraphs_tr": [
+    "Qualcomm'un Eylül ayında piyasaya sürülen Snapdragon 8 Elite Extreme Gen 6 yonga seti, hâlihazırda cihaz içi yapay zekâya büyük önem veriyor. Şimdi şirketin CEO'su Cristiano Amon, Qualcomm'un Mart ayında düzenlenecek Mobil Dünya Kongresi'nde özel bir yapay zekâ yardımcı işlemcisini duyuracağını açıkladı.",
+    "Bu hafta başında UBS Global Teknoloji ve Yapay Zekâ Konferansı'nda konuşan Amon, çipin telefonlar ve tabletler için bir yardımcı işlemci olarak çalışacağını söyledi. Çipi, avucunun içine sığacak kadar küçük, Yüksek Bant Genişliğinde Hesaplama (HBC) özelliğine sahip, HBC'yi kendi başına başlatabilmesi için kendi CPU'su olan ve türü belirtilmeyen bir yapay zekâ hızlandırıcısı bulunan çok küçük bir çip olarak tanımladı. HBC, Qualcomm'un belleği doğrudan işlem kalıbına yerleştirme yöntemidir. Böylece verilerin çok uzağa gitmesi gerekmez ve bu da performansı, verimliliği ve gecikme süresini iyileştirmelidir.",
+    "Amon, Qualcomm'un bu çipi müşterilerin talebi üzerine geliştirdiğini söyledi. Amon, öncü yapay zekâ şirketlerinin kendisine, 2028 yılına kadar tüm gün pil ömrüne sahip bir telefon form faktöründe 100 milyar parametreli modelleri çalıştırmaları gerekeceğini söylediklerini de ekledi. Bu, Qualcomm'un bu yongaya eklediği bir özellikten ziyade bir müşteri talebidir, ancak hedeflenen ölçek hakkında bir fikir vermektedir.",
+    "Bağlam açısından Qualcomm, Snapdragon 8 Elite Extreme Gen 6'nın hâlihazırda 30 milyar veya daha fazla parametreye sahip Uzman Karışımı modellerini çalıştırabildiğini söylüyor. Amon ayrıca, bunların hiçbirinin buluttan bir şey götürmediğini ve bulutun büyümeye devam edeceğini beklediğini de vurguladı. Ancak yapay zekâ ajanlarının telefonunuzda çalışıp sizin adınıza telefonu kullandığı bir gelecek öngörüyor ve insanların şu anda bir Mac mini'de yürüttüğü türden yapay zekâ orkestrasyon çalışmalarının sonunda telefonlarda da yürütülebileceğini ileri sürüyor.",
+    "Amon, Qualcomm'un HBC'yi edge, otomobiller ve veri merkezi genelinde ölçeklendirmeyi hedeflediğinden, aynı çipin robotik ve endüstriyel cihazlarda da yer alması gerektiğini sözlerine ekledi. Qualcomm'un mart ayında tanıtacağı telefon versiyonunun gerçekte ne kadar yetenekli olduğunu o zaman göreceğiz."
+  ],
+  "tags_tr": [
+    "Öne Çıkanlar",
+    "Qualcomm",
+    "Android"
+  ]
+}

@@ -10408,5 +10408,35 @@
     "slug": "apple_announces_its_2026_app_store_award_winners-news-75770",
     "status": "ok",
     "url": "https://www.gsmarena.com/apple_announces_its_2026_app_store_award_winners-news-75770.php"
+  },
+  "75773": {
+    "content_hash": "a05d40774befc350bb0f82bd9351f816f4dfc1cd780254e735610fd20c2d6333",
+    "date": "04 December 2026",
+    "fetched_at": "2026-12-04T16:33:28.970835+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php"
+  },
+  "75774": {
+    "content_hash": "ff3268c1189a5796c720a2f81d7684ef659d686a11c2c656ee6acc94ee7449ff",
+    "date": "04 December 2026",
+    "fetched_at": "2026-12-04T16:33:42.882573+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "vivo_s70_series_launch_date_is_now_official-news-75774",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php"
+  },
+  "75776": {
+    "content_hash": "d3083c2e256e24f0b210ba85d5a93ea5f7e62e085bd202a776efbc0b099f11cd",
+    "date": "04 December 2026",
+    "fetched_at": "2026-12-04T16:33:04.552517+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php"
   }
 }
