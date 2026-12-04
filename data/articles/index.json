@@ -1,63 +1,103 @@
 [
   {
-    "slug": "tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740",
-    "url": "https://www.gsmarena.com/tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740.php",
+    "slug": "omdia_wearable_market_rebounded_in_q3_screenless_bands_became_the_next_big_thing-news-75756",
+    "url": "https://www.gsmarena.com/omdia_wearable_market_rebounded_in_q3_screenless_bands_became_the_next_big_thing-news-75756.php",
+    "date": "04 December 2026",
+    "fetched_at": "2026-12-04T07:03:17.268339+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "b33d8dc68a7f92fe52db7cf6add1aac1d89c9432c7f9754c0598a6c219a0a49b"
+  },
+  {
+    "slug": "alleged_oneplus_turbo_7_appears_on_geekbench_reveals_its_chipset-news-75760",
+    "url": "https://www.gsmarena.com/alleged_oneplus_turbo_7_appears_on_geekbench_reveals_its_chipset-news-75760.php",
+    "date": "04 December 2026",
+    "fetched_at": "2026-12-04T07:03:02.943733+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "89da45313e45f655b47a8851a96e7b03cdd675ed13eb7b82e7ea1bf7a8a6fcbc"
+  },
+  {
+    "slug": "samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764",
+    "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php",
+    "date": "04 December 2026",
+    "fetched_at": "2026-12-04T07:02:39.925099+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "d26bd6945885e4c464e0ff4a938807218676d5d357321445d202ee916ccc62d9"
+  },
+  {
+    "slug": "apple_announces_its_2026_app_store_award_winners-news-75770",
+    "url": "https://www.gsmarena.com/apple_announces_its_2026_app_store_award_winners-news-75770.php",
+    "date": "04 December 2026",
+    "fetched_at": "2026-12-04T07:01:59.015039+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "b6d5f1a79bb4918576aa68ab5870f9fc3d459bdf7b15fb1438d6d97497498c4e"
+  },
+  {
+    "content_hash": "e0df8171a05c999b460611e886fe187905b4803f0094c8abdd90e43ade492280",
     "date": "03 December 2026",
     "fetched_at": "2026-12-03T09:40:35.389003+00:00",
-    "status": "ok",
-    "retries": 0,
     "last_error": "",
-    "content_hash": "e0df8171a05c999b460611e886fe187905b4803f0094c8abdd90e43ade492280"
+    "retries": 0,
+    "slug": "tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740.php"
   },
   {
-    "slug": "vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739",
-    "url": "https://www.gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php",
+    "content_hash": "050f2a23e7a3993f96679a1b07686c88258d8c26415008f0b84c6a20dbb9bf79",
     "date": "03 December 2026",
     "fetched_at": "2026-12-03T09:40:24.185777+00:00",
-    "status": "ok",
-    "retries": 0,
     "last_error": "",
-    "content_hash": "050f2a23e7a3993f96679a1b07686c88258d8c26415008f0b84c6a20dbb9bf79"
+    "retries": 0,
+    "slug": "vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php"
   },
   {
-    "slug": "more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742",
-    "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php",
+    "content_hash": "7eebf0baa58ef6d2d4e8bf52e11a91c33415cb7517ee439f7116348439b4a209",
     "date": "03 December 2026",
     "fetched_at": "2026-12-03T09:40:10.054659+00:00",
-    "status": "ok",
-    "retries": 0,
     "last_error": "",
-    "content_hash": "7eebf0baa58ef6d2d4e8bf52e11a91c33415cb7517ee439f7116348439b4a209"
+    "retries": 0,
+    "slug": "more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php"
   },
   {
-    "slug": "google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747",
-    "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php",
+    "content_hash": "ca396f25c8b961592a73540b7e390c25f2c673023729ce89e4d408b3feafc370",
     "date": "03 December 2026",
     "fetched_at": "2026-12-03T09:39:47.360746+00:00",
-    "status": "ok",
-    "retries": 0,
     "last_error": "",
-    "content_hash": "ca396f25c8b961592a73540b7e390c25f2c673023729ce89e4d408b3feafc370"
+    "retries": 0,
+    "slug": "google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php"
   },
   {
-    "slug": "fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746",
-    "url": "https://www.gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php",
+    "content_hash": "c9b659eea9be7cadc8f25731bf9ba9367d2f9be7d5751354055de708eb6a985e",
     "date": "03 December 2026",
     "fetched_at": "2026-12-03T09:39:31.954905+00:00",
-    "status": "ok",
-    "retries": 0,
     "last_error": "",
-    "content_hash": "c9b659eea9be7cadc8f25731bf9ba9367d2f9be7d5751354055de708eb6a985e"
+    "retries": 0,
+    "slug": "fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php"
   },
   {
-    "slug": "vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748",
-    "url": "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748.php",
+    "content_hash": "d42dd703bfcdc38758063798d4104eb44312c8e9ddcb0a4dbfe84d1c9c9432dd",
     "date": "03 December 2026",
     "fetched_at": "2026-12-03T09:38:53.925912+00:00",
-    "status": "ok",
-    "retries": 0,
     "last_error": "",
-    "content_hash": "d42dd703bfcdc38758063798d4104eb44312c8e9ddcb0a4dbfe84d1c9c9432dd"
+    "retries": 0,
+    "slug": "vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748.php"
   },
   {
     "content_hash": "03be532b6898a58660f02c0950c1d86bc9a32c2b8c2dfcc96638df8f5f9357c0",
