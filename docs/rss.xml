@@ -6,7 +6,69 @@
     <atom:link href="https://www.gsmarena.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>GSMArena haberlerinin eksiksiz Türkçe çevirisi</description>
     <language>tr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:59:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:40:41 +0000</lastBuildDate>
+    <item>
+      <title>Noel erken geldi: Google, Android 18 Beta 1'i duyurdu ve bu sürüm hâlihazırda Pixel cihazlar için mevcut</title>
+      <link>https://www.gsmarena.com/google_android_18_beta_1-news-75792.php</link>
+      <guid isPermaLink="true">https://www.gsmarena.com/google_android_18_beta_1-news-75792.php</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Sagar</author>
+      <category>Öne Çıkanlar</category><category>Google</category><category>Android</category><category>İlan</category>
+      <description>Google, dahili kod adı &quot;daifuku&quot; olan Android 18 Beta 1'in piyasaya sürüleceğini duyurarak herkesi şaşırttı.</description>
+      <content:encoded><![CDATA[<p>Google, dahili kod adı &quot;daifuku&quot; olan Android 18 Beta 1'in piyasaya sürüleceğini duyurarak herkesi şaşırttı.</p>
+<p>Google, bu sürümün, Android 17 QPR3 Beta programının sona ermesiyle paralel olarak yürütülen iki haftalık Android 18 Beta sürüm döngüsünü başlattığını söylüyor. Şirket, bu Betadan Şubat 2027'de hedeflenen Platform Kararlılığı kilometre taşına &quot;hızlı bir şekilde&quot; geçecektir.</p>
+<p>Google, Android 18 güncellemelerini bir dizi üç aylık sürümle yayımlamayı planlıyor. Bunlardan yalnızca 2027'nin ikinci çeyreğinde yayımlanacak olan sürümde, uygulamaları bozan davranış değişiklikleri yapılması planlanıyor.</p>
+<p>Google, Android 18 ile bir uygulama süreci görünür bir kullanıcı arayüzü olmadan bir hizmeti çalıştırdığında geçerli olan süreç başına esnek bellek sınırlarını getiriyor. Bu, özellikle 4 GB ila 8 GB RAM'e sahip cihazlarda faydalı olacaktır.</p>
+<p>Ayrıca, yerleşik Fotoğraf Seçicide özelleştirilebilir gezinme seçenekleri sunar ve anında HEIF/HEIC'den JPEG'e dönüştürmeyi destekler. Dönüştürülen kopyalar EXIF verilerini korur.</p>
+<p>Android 18 Beta 1 ayrıca yeni bir özel DNS arayüzü, genişletilmiş kilit ekranı uygulama kısayolu uyumluluğu ve numaralı sayımlarla bildirim rozetleri ekliyor. Ancak bunlar varsayılan olarak etkin değildir.</p>
+<p>Android 18 Beta 1 hakkında daha fazla bilgi edinmek için Google'ın ayrıntılı gönderisini buradan okuyabilirsiniz.</p>
+<p>Pixel 7 veya daha yeni bir modele sahipseniz Android Beta Programına kaydolarak Android 18 Beta 1'i deneyebilirsiniz. Android 18'in fabrika görüntüleri ve uygun Pixel cihazları için OTA'lar buradan ve buradan indirilebilir.</p>
+<p>Uygun bir Pixel cihazınız yoksa Android Studio'daki Android Emülatörü ile 64 bit sistem görüntülerini kullanabilirsiniz. Bu konuda daha fazla ayrıntıyı burada bulabilirsiniz.</p>
+<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/google_android_18_beta_1-news-75792/immaculate_001.jpg" alt="Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
+<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/google_android_18_beta_1-news-75792/immaculate_002.jpg" alt="Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
+<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/google_android_18_beta_1-news-75792/immaculate_003.jpg" alt="Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Meta, Avrupa'da WhatsApp üçüncü taraf grup sohbetlerini duyurdu</title>
+      <link>https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php</link>
+      <guid isPermaLink="true">https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Sagar</author>
+      <category>Öne Çıkanlar</category><category>WhatsApp</category><category>Android</category><category>iOS</category><category>Uygulamalar</category><category>Online Hizmetler</category><category>Sosyal ağlar</category>
+      <description>Geçen Kasım ayında Meta, Avrupa Birliği'ndeki (AB) WhatsApp kullanıcıları için bloğun Dijital Piyasalar Yasası'nın (DMA) birlikte çalışabilirlik gerekliliklerine uymak amacıyla bir &quot;üçüncü taraf sohbetleri&quot; özelliğini duyurmuştu. Bu özellik, WhatsApp kullanıcılarının Balsio (o zamanlar BirdyChat olarak adlandırılıyordu) ve Haiket kullanıcılarıyla bu uygulamalarda hesap oluşturmadan doğrudan sohbet etmelerini sağlıyordu. Şimdi Meta, AB'deki WhatsApp kullanıcıları için üçüncü taraf grup sohbetlerini duyurdu.</description>
+      <content:encoded><![CDATA[<p>Geçen Kasım ayında Meta, Avrupa Birliği'ndeki (AB) WhatsApp kullanıcıları için bloğun Dijital Piyasalar Yasası'nın (DMA) birlikte çalışabilirlik gerekliliklerine uymak amacıyla bir &quot;üçüncü taraf sohbetleri&quot; özelliğini duyurmuştu. Bu özellik, WhatsApp kullanıcılarının Balsio (o zamanlar BirdyChat olarak adlandırılıyordu) ve Haiket kullanıcılarıyla bu uygulamalarda hesap oluşturmadan doğrudan sohbet etmelerini sağlıyordu. Şimdi Meta, AB'deki WhatsApp kullanıcıları için üçüncü taraf grup sohbetlerini duyurdu.</p>
+<p>Balsio, Meta'nın WhatsApp'ın üçüncü taraf grup sohbetleri özelliğini destekleyen ilk ortağıdır ve her iki uygulamanın kullanıcılarının diğer uygulamada bir hesap oluşturmadan grup sohbetleri yapmasına olanak tanır. Kullanıcılar metin, fotoğraf, video, dosya ve sesli mesaj paylaşabilir.</p>
+<p>Bir üçüncü taraf grup sohbeti başlatmak veya böyle bir sohbete katılmak için WhatsApp kullanıcılarının &quot;üçüncü taraf sohbetleri&quot; özelliğini etkinleştirmesi, Balsio kullanıcılarının ise &quot;WhatsApp mesajlaşma&quot; özelliğini açması gerekir. Üçüncü taraf mesajlaşma uygulamalarındaki kişilerle bağlantı kurmanın isteğe bağlı olduğunu ve üçüncü taraf sohbetlerinin istediğiniz zaman açılıp kapatılabileceğini unutmayın.</p>
+<p>Ayrıca, üçüncü taraf grup sohbetlerinde en fazla 20 katılımcı olabilir ve bu özellik Android, iPhone ve iPad için Balsio uygulamalarında mevcuttur. Masaüstü ve web uygulamalarında kullanılamaz ve API veya MCP işlevlerini desteklemez.</p>
+<p>Meta, üçüncü taraf grup sohbetleri için geçen yıl bire bir sohbetlerde uyguladığı temel ilkelerin aynısını izlediğini söylüyor. Bu ilkeler şunlardır:</p>
+<p>Kullanıcı güvenliğini ve gizliliğini koruma: Dijital Piyasalar Yasası gereklilikleri doğrultusunda, üçüncü taraf mesajlaşma uygulamaları WhatsApp ile aynı düzeyde uçtan uca şifreleme kullanmalıdır.</p>
+<p>Açık ve basit bir deneyim: Kullanıcılara basit bir katılım deneyimi sunarken, WhatsApp'taki grup sohbetleri ile üçüncü taraf grup sohbetleri arasındaki temel farkları anlamalarını sağlıyoruz.</p>
+<p>Avrupalı kullanıcılar için geçerlidir: Dijital Piyasalar Yasası (DMA) gereklilikleri uyarınca, üçüncü taraf sohbetleri Avrupa Bölgesi'ndeki kişiler için geçerlidir.</p>
+<p>AB'de üçüncü taraf sohbetleri özelliğini açmış olan WhatsApp kullanıcıları, önümüzdeki haftalarda üçüncü taraf grup sohbetlerinin nasıl işlediğini ve kendilerini bir gruba kimlerin ekleyebileceğini nasıl seçebileceklerini açıklayan bir uygulama içi bildirim görecekler. Kullanıcılar bu ayarı istedikleri zaman değiştirebilir ve üçüncü taraf uygulama kullanıcılarını, diğer WhatsApp kullanıcılarını engelledikleri ve şikâyet ettikleri şekilde engelleyebilir ve şikâyet edebilirler.</p>
+<p>Balsio, bu özelliğin başarısıyla ilgili olarak kullanıcıları tarafından gönderilen mesajların yaklaşık üçte birinin birlikte çalışabilirlik yoluyla WhatsApp kullanıcılarına gittiğini söyledi. Ayrıca Mayıs 2026'dan bu yana Avrupa Ekonomik Alanı'ndaki (AEA) 21 ülkeden insanlar, akranlarıyla bağlantı kurmak için üçüncü taraf sohbetleri özelliğini kullanmaktadır.</p>
+<p>Üçüncü taraf grup sohbetleri özelliğine ilişkin olarak Avrupa Komisyonu Dijital Piyasalar Yasası Uygulama Birimi Başkanı Michael Konig şunları söyledi: &quot;Grup sohbetleri birlikte çalışabilirliğinin hayata geçirilmesi, Dijital Piyasalar Yasası kapsamında mesajlaşma birlikte çalışabilirliği açısından önemli bir kilometre taşıdır. Kullanıcılara, kişilerle iletişim kurmaya devam etme olanağını kaybetmeden istedikleri mesajlaşma hizmetini seçme konusunda daha fazla özgürlük tanıyarak birlikte çalışabilirlik, daha küçük mesajlaşma hizmeti sağlayıcılarının rekabet etmesine ve yenilikler geliştirmesine yardımcı olabilir. &quot;</p>
+<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/whatsapp_third_party_group_chats_europe-news-75793/immaculate_001.jpg" alt="WhatsApp third-party group chats announced in Europe by Meta" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fırsat: Samsung Galaxy Z Fold8'de 450 $'a varan indirim</title>
+      <link>https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php</link>
+      <guid isPermaLink="true">https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <author>Peter</author>
+      <category>Öne Çıkanlar</category><category>Fırsatlar</category><category>Samsung</category><category>Android</category>
+      <description>Amazon'un Kara Cuma haftası, Samsung Galaxy Z Fold8 için sağlam bir 350 $ indirimle başladı. Birkaç gün sonra indirim, 256 GB'lık temel model için 400 $, 512 GB'lık model için ise 450 $ oldu. Tüm Black Friday/Cyber Monday işi sona erdiğine göre fiyatların normale döneceğini düşünmüştük, ancak dönmediler.</description>
+      <content:encoded><![CDATA[<p>Amazon'un Kara Cuma haftası, Samsung Galaxy Z Fold8 için sağlam bir 350 $ indirimle başladı. Birkaç gün sonra indirim, 256 GB'lık temel model için 400 $, 512 GB'lık model için ise 450 $ oldu. Tüm Black Friday/Cyber Monday işi sona erdiğine göre fiyatların normale döneceğini düşünmüştük, ancak dönmediler.</p>
+<p>Samsung Galaxy Z Fold 8</p>
+<p>Yani büyük indirim etkinliğini kaçırdıysanız Z Fold8'i hâlâ tavsiye edilen perakende satış fiyatının çok altında satın alabilirsiniz. Bunun bir önemi varsa, iPhone Duo'nun başlangıç fiyatı 256 GB'lık temel model için 2.000 $'dır. Bu, en azından Motorola bu konuda bir şeyler yapana kadar ABD pazarındaki tek diğer geniş katlanabilir telefondur.</p>
+<p>Samsung'un mühendisleri ince ve hafif katlanabilir cihazlar üretme konusunda uzmandır. Galaxy Z Fold8 kapalıyken 9,7 mm kalınlığındadır ve yalnızca 201 g ağırlığındadır. Karşılaştırma yapacak olursak Duo kapalıyken 11,3 mm kalınlığında ve 254 g ağırlığındadır. iPhone 18 Pro bile Z Fold8'den 10 g daha ağır.</p>
+<p>Daha büyük olan Galaxy Z Fold8 Ultra'yı da göz önünde bulundurmalısınız. Bu model kapalıyken 8,9 mm ile daha da ince ve 215 g ağırlığında. İşte Z Fold8 ve Z Fold8 Ultra arasında ayrıntılı bir karşılaştırma.</p>
+<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783/immaculate_001.jpg" alt="Samsung Galaxy Z Fold8" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
+<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783/immaculate_002.jpg" alt="Samsung Galaxy Z Fold8" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
+<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783/immaculate_003.jpg" alt="Samsung Galaxy Z Fold8" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
+<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783/immaculate_004.jpg" alt="Samsung Galaxy Z Fold8" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
+<div style="clear:both;margin:16px 0;position:relative;width:100%;padding-top:56.25%;overflow:hidden;background:#000;"><iframe src="https://www.youtube.com/embed/CneADEw4NCs" title="Video" loading="lazy" allowfullscreen frameborder="0" style="position:absolute;top:0;left:0;width:100%;height:100%;display:block;border:0;float:none;"></iframe></div>
+<div style="clear:both;margin:16px 0;position:relative;width:100%;padding-top:56.25%;overflow:hidden;background:#000;"><iframe src="https://www.youtube.com/embed/Ke6wrnvzEUQ" title="Video" loading="lazy" allowfullscreen frameborder="0" style="position:absolute;top:0;left:0;width:100%;height:100%;display:block;border:0;float:none;"></iframe></div>]]></content:encoded>
+    </item>
     <item>
       <title>Fırsat: Galaxy S26 Ultra 460 £ indirimli ve Samsung İngiltere 200 £ para puan sunuyor</title>
       <link>https://www.gsmarena.com/deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784.php</link>
@@ -1234,55 +1296,6 @@
 <p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/vivo_x500_pro_max_apex_orange_hands_on-news-75651/immaculate_008.jpg" alt="vivo X500 Pro Max Apex Orange hands-on" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
 <p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/vivo_x500_pro_max_apex_orange_hands_on-news-75651/immaculate_009.jpg" alt="Ports and controls" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
 <p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/vivo_x500_pro_max_apex_orange_hands_on-news-75651/immaculate_010.jpg" alt="vivo X500 Pro Max Apex Orange hands-on" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Deals: the best Android tablet and iPad offers, plus Windows laptops and Macs too</title>
-      <link>https://www.gsmarena.com/deals_the_best_android_tablet_and_ipad_offers_plus_windows_laptops_and_macs_too-news-75649.php</link>
-      <guid isPermaLink="true">https://www.gsmarena.com/deals_the_best_android_tablet_and_ipad_offers_plus_windows_laptops_and_macs_too-news-75649.php</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <author>Peter</author>
-      <category>Featured</category><category>Deals</category><category>Samsung</category><category>Apple</category><category>Amazon</category><category>Microsoft</category><category>Android</category><category>iPadOS</category><category>Windows</category><category>Laptops</category>
-      <description>We’ve already looked at the top smartphone deals from Amazon Germany that are on offer for Black Friday week. Now, let’s do the same for tablets, laptops and even some computers. Samsung has both Android tablets and Windows laptops, while Apple has iPadOS tablets and a couple of Macs. There are also Amazon’s latest Android tablets and Microsoft’s Windows-on-ARM devices.</description>
-      <content:encoded><![CDATA[<p>We’ve already looked at the top smartphone deals from Amazon Germany that are on offer for Black Friday week. Now, let’s do the same for tablets, laptops and even some computers. Samsung has both Android tablets and Windows laptops, while Apple has iPadOS tablets and a couple of Macs. There are also Amazon’s latest Android tablets and Microsoft’s Windows-on-ARM devices.</p>
-<p>The Samsung tablet deals mostly feature older models – like the two previous Tab S Ultra versions and the small Tab S11. That one is still current, though, as the Tab S12 series only has an Ultra and a Plus.</p>
-<p>Samsung’s Windows laptops run on a selection of Intel Core Ultra Series 3 CPUs (Panther Lake). The lower-end models have IPS displays (with or without touch), while the more premium Pro model switches to 120Hz OLED.</p>
-<p>The iPad Air models offer a good mix of features and performance. However, they still have 60Hz IPS LCDs. If you want the new 120Hz Tandem OLED displays, you’ll have to spend iPad Pro money. There are cheaper options like the vanilla iPad and the old iPad mini.</p>
-<p>This Apple Mac Mini uses the latest M6 chipset. It has a 2.5Gb Ethernet port, 3x Thunderbolt ports and an HDMI port on the back, plus 2x USB-C ports on the front. The Apple iMac also has the M6, but getting more than two ports costs extra – consider buying a USB hub instead. Also, that’s a lot of money for an all-in-one computer, but note that you get a high-quality 24” 4.5K IPS LCD, a Magic Keyboard and a Magic Mouse. The keyboard and mouse alone will cost you €150 if bought separately.</p>
-<p>Amazon recently launched a series of Alexa tablets – these run proper Android (Google Play Store and all) and have premium builds featuring an aluminum chassis. Note that the Alexa Tablet 12 Pro comes without ads by default (but that is not the case for the other two). Also, we’ve linked the version with a glare-resistant Nanomatte display – it’s only a €10 upgrade and we think it’s well worth it. This version is also quite powerful by Amazon tablet standards with a Dimensity 8400 chipset.</p>
-<p>The Amazon Kids Tablet comes in two sizes and a kid-proof protective case. This one doesn’t have ads and includes a free year of Kids+, which offers a curated selection of books, videos, games and apps for kids. It also has access to the Google Play Store for when kiddo grows up.</p>
-<p>The Microsoft Surface Pro is a Windows-on-ARM tablet – this version comes without the optional keyboard. If a keyboard is what you’re after, you may as well pick up the Surface Laptop instead.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Apple reportedly revamping notifications once again with iOS 28</title>
-      <link>https://www.gsmarena.com/apple_reportedly_revamping_notifications_once_again_with_ios_28-news-75646.php</link>
-      <guid isPermaLink="true">https://www.gsmarena.com/apple_reportedly_revamping_notifications_once_again_with_ios_28-news-75646.php</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <author>Siddharth</author>
-      <category>Featured</category><category>Apple</category><category>iOS</category><category>Mobile software</category><category>Rumors</category>
-      <description>Apple has revamped its iOS notification system several times over the years, including the infamous AI-generated notification summaries that were introduced with iOS 18. Now, the company is reportedly preparing another overhaul with iOS 28.</description>
-      <content:encoded><![CDATA[<p>Apple has revamped its iOS notification system several times over the years, including the infamous AI-generated notification summaries that were introduced with iOS 18. Now, the company is reportedly preparing another overhaul with iOS 28.</p>
-<p>While the exact nature of the iOS 28 notifications overhaul remains unknown, MacRumors’ Joe Rossignol claims to have heard from multiple sources that Apple is planning a revamp for next year.</p>
-<p>The sources reportedly said that the Notification Center in iOS 28 will receive significant changes, but stopped short of sharing any further details. As with any early rumor, it's best to take this with a grain of salt.</p>
-<p>Apple is currently testing iOS 27.3, which is in beta. The company is expected to unveil iOS 28 at WWDC next year, where it will also showcase the new features coming to the next version of its mobile operating system.</p>
-<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/apple_reportedly_revamping_notifications_once_again_with_ios_28-news-75646/immaculate_001.jpg" alt="Apple reportedly revamping notifications once again with iOS 28" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>HMD Rise goes official with a 6.51-inch display and a 5,000mAh battery</title>
-      <link>https://www.gsmarena.com/hmd_rise_goes_official_with_a_651inch_display_and_a_5000mah_battery-news-75657.php</link>
-      <guid isPermaLink="true">https://www.gsmarena.com/hmd_rise_goes_official_with_a_651inch_display_and_a_5000mah_battery-news-75657.php</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <author>Siddharth</author>
-      <category>Featured</category><category>HMD</category><category>Android</category><category>Announcement</category>
-      <description>Barely a day after its full specifications leaked online, the HMD Rise has officially launched in India. The phone comes with features including a 5,000mAh battery and a single 13MP rear camera.</description>
-      <content:encoded><![CDATA[<p>Barely a day after its full specifications leaked online, the HMD Rise has officially launched in India. The phone comes with features including a 5,000mAh battery and a single 13MP rear camera.</p>
-<p>The affordable 4G handset is powered by a Unisoc 9863A octa-core chipset, which is paired with 4GB of RAM and 64GB of internal storage. Luckily, the storage is expandable up to 128GB via a microSD card.</p>
-<p>It has a 6.517-inch LCD display up front with a waterdrop notch that houses a 5MP selfie camera. At the back, the phone features a 13MP primary camera and an LED flash.</p>
-<p>The HMD Rise has a 5,000mAh battery, a 3.5mm headphone jack, and runs Android 16 Go Edition. HMD is promising 2 years of security updates and you get the Indus AI assistant that supports 22 Indian languages.</p>
-<p>Pricing wise, the Rise will be available via Flipkart from December 2 onwards for INR 9,999.</p>
-<p>It is being offered in Emerald Gold, Indigo Silver, and Midnight color options. The HMD Rise features a dual-tone design.</p>
-<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/hmd_rise_goes_official_with_a_651inch_display_and_a_5000mah_battery-news-75657/immaculate_001.jpg" alt="HMD Rise goes official with a 6.51-inch display and a 5,000mAh battery" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
-<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/hmd_rise_goes_official_with_a_651inch_display_and_a_5000mah_battery-news-75657/immaculate_002.jpg" alt="Görsel" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>
-<p style="clear:both;margin:16px 0;"><img src="https://umutevicom-commits.github.io/tarihte/data/images/hmd_rise_goes_official_with_a_651inch_display_and_a_5000mah_battery-news-75657/immaculate_003.jpg" alt="Görsel" loading="lazy" style="display:block;width:100%;height:auto;max-width:100%;margin:0;float:none;clear:both;" /></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

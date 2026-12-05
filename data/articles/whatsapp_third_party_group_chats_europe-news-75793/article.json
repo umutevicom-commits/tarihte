@@ -1,0 +1,61 @@
+{
+  "url": "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php",
+  "slug": "whatsapp_third_party_group_chats_europe-news-75793",
+  "title": "WhatsApp third-party group chats announced in Europe by Meta",
+  "news_id": "75793",
+  "date": "05 December 2026",
+  "author": "Sagar",
+  "tags": [
+    "Featured",
+    "WhatsApp",
+    "Android",
+    "iOS",
+    "Apps",
+    "Online services",
+    "Social networks"
+  ],
+  "body_paragraphs": [
+    "Last November, Meta announced a “third-party chats” feature for WhatsApp users in the European Union (EU) to comply with the bloc's Digital Markets Act (DMA) interoperability requirements. This let WhatsApp users chat directly with users of Balsio (then called BirdyChat) and Haiket without creating accounts with those apps. Now, Meta has announced third-party group chats for WhatsApp users in the EU.",
+    "Balsio is Meta's first partner to support WhatsApp's third-party group chats feature, allowing users of both apps to have group conversations without creating an account with the other app. Users can share text, photos, videos, files, and voice messages.",
+    "To start a third-party group chat or participate in one, WhatsApp users need to enable the \"third-party chats\" feature, while Balsio users need to turn on \"WhatsApp messaging.\" Note that connecting with people on third-party messaging apps is optional, and third-party chats can be turned on or off at any time.",
+    "Furthermore, third-party group chats can have up to 20 participants, and this feature is available in the Balsio apps for Android, iPhone, and iPad. It's not available on desktop and web apps, and it doesn't support API or MCP functionality.",
+    "Meta says it followed the same core principles for third-party group chats that it did for one-to-one chats last year. They are:",
+    "Protecting user security and privacy: In line with DMA requirements, third-party messaging apps must use the same level of E2EE as WhatsApp.",
+    "Clear and simple experience: We’re providing users with a simple onboarding experience, while ensuring they understand the main differences between group chats on WhatsApp and third-party group chats.",
+    "Available to European users: In line with DMA requirements, third-party chats are available to people in the European Region.",
+    "WhatsApp users who have turned on the third-party chats feature in the EU will see an in-app notification over the coming weeks explaining how third-party group chats work and how to choose who can add them to one. Users can change this setting at any time, and they can block and report third-party app users the same way they block and report other WhatsApp users.",
+    "Regarding the success of this feature, Balsio said about one in three messages sent by its users go to WhatsApp users through interoperability. And since May 2026, people from across 21 countries in the European Economic Area (EEA) have used the third-party chats feature to connect with their peers.",
+    "Commenting on the third-party group chats feature, Michael Konig, Head of Unit, DMA enforcement, European Commission, said, \" The roll out of group chats interoperability constitutes a significant milestone for messaging interoperability under the DMA. By giving users greater freedom to opt for the messaging service of their choice without losing the ability to continue communicating with their contacts, interoperability can help smaller messaging providers compete and innovate. \""
+  ],
+  "images": [
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/whatsapp_third_party_group_chats_europe-news-75793/immaculate_001.jpg",
+      "alt": "WhatsApp third-party group chats announced in Europe by Meta"
+    }
+  ],
+  "videos": [],
+  "fetched_at": "2026-12-05T18:39:39.726365+00:00",
+  "title_tr": "Meta, Avrupa'da WhatsApp üçüncü taraf grup sohbetlerini duyurdu",
+  "body_paragraphs_tr": [
+    "Geçen Kasım ayında Meta, Avrupa Birliği'ndeki (AB) WhatsApp kullanıcıları için bloğun Dijital Piyasalar Yasası'nın (DMA) birlikte çalışabilirlik gerekliliklerine uymak amacıyla bir \"üçüncü taraf sohbetleri\" özelliğini duyurmuştu. Bu özellik, WhatsApp kullanıcılarının Balsio (o zamanlar BirdyChat olarak adlandırılıyordu) ve Haiket kullanıcılarıyla bu uygulamalarda hesap oluşturmadan doğrudan sohbet etmelerini sağlıyordu. Şimdi Meta, AB'deki WhatsApp kullanıcıları için üçüncü taraf grup sohbetlerini duyurdu.",
+    "Balsio, Meta'nın WhatsApp'ın üçüncü taraf grup sohbetleri özelliğini destekleyen ilk ortağıdır ve her iki uygulamanın kullanıcılarının diğer uygulamada bir hesap oluşturmadan grup sohbetleri yapmasına olanak tanır. Kullanıcılar metin, fotoğraf, video, dosya ve sesli mesaj paylaşabilir.",
+    "Bir üçüncü taraf grup sohbeti başlatmak veya böyle bir sohbete katılmak için WhatsApp kullanıcılarının \"üçüncü taraf sohbetleri\" özelliğini etkinleştirmesi, Balsio kullanıcılarının ise \"WhatsApp mesajlaşma\" özelliğini açması gerekir. Üçüncü taraf mesajlaşma uygulamalarındaki kişilerle bağlantı kurmanın isteğe bağlı olduğunu ve üçüncü taraf sohbetlerinin istediğiniz zaman açılıp kapatılabileceğini unutmayın.",
+    "Ayrıca, üçüncü taraf grup sohbetlerinde en fazla 20 katılımcı olabilir ve bu özellik Android, iPhone ve iPad için Balsio uygulamalarında mevcuttur. Masaüstü ve web uygulamalarında kullanılamaz ve API veya MCP işlevlerini desteklemez.",
+    "Meta, üçüncü taraf grup sohbetleri için geçen yıl bire bir sohbetlerde uyguladığı temel ilkelerin aynısını izlediğini söylüyor. Bu ilkeler şunlardır:",
+    "Kullanıcı güvenliğini ve gizliliğini koruma: Dijital Piyasalar Yasası gereklilikleri doğrultusunda, üçüncü taraf mesajlaşma uygulamaları WhatsApp ile aynı düzeyde uçtan uca şifreleme kullanmalıdır.",
+    "Açık ve basit bir deneyim: Kullanıcılara basit bir katılım deneyimi sunarken, WhatsApp'taki grup sohbetleri ile üçüncü taraf grup sohbetleri arasındaki temel farkları anlamalarını sağlıyoruz.",
+    "Avrupalı kullanıcılar için geçerlidir: Dijital Piyasalar Yasası (DMA) gereklilikleri uyarınca, üçüncü taraf sohbetleri Avrupa Bölgesi'ndeki kişiler için geçerlidir.",
+    "AB'de üçüncü taraf sohbetleri özelliğini açmış olan WhatsApp kullanıcıları, önümüzdeki haftalarda üçüncü taraf grup sohbetlerinin nasıl işlediğini ve kendilerini bir gruba kimlerin ekleyebileceğini nasıl seçebileceklerini açıklayan bir uygulama içi bildirim görecekler. Kullanıcılar bu ayarı istedikleri zaman değiştirebilir ve üçüncü taraf uygulama kullanıcılarını, diğer WhatsApp kullanıcılarını engelledikleri ve şikâyet ettikleri şekilde engelleyebilir ve şikâyet edebilirler.",
+    "Balsio, bu özelliğin başarısıyla ilgili olarak kullanıcıları tarafından gönderilen mesajların yaklaşık üçte birinin birlikte çalışabilirlik yoluyla WhatsApp kullanıcılarına gittiğini söyledi. Ayrıca Mayıs 2026'dan bu yana Avrupa Ekonomik Alanı'ndaki (AEA) 21 ülkeden insanlar, akranlarıyla bağlantı kurmak için üçüncü taraf sohbetleri özelliğini kullanmaktadır.",
+    "Üçüncü taraf grup sohbetleri özelliğine ilişkin olarak Avrupa Komisyonu Dijital Piyasalar Yasası Uygulama Birimi Başkanı Michael Konig şunları söyledi: \"Grup sohbetleri birlikte çalışabilirliğinin hayata geçirilmesi, Dijital Piyasalar Yasası kapsamında mesajlaşma birlikte çalışabilirliği açısından önemli bir kilometre taşıdır. Kullanıcılara, kişilerle iletişim kurmaya devam etme olanağını kaybetmeden istedikleri mesajlaşma hizmetini seçme konusunda daha fazla özgürlük tanıyarak birlikte çalışabilirlik, daha küçük mesajlaşma hizmeti sağlayıcılarının rekabet etmesine ve yenilikler geliştirmesine yardımcı olabilir. \""
+  ],
+  "tags_tr": [
+    "Öne Çıkanlar",
+    "WhatsApp",
+    "Android",
+    "iOS",
+    "Uygulamalar",
+    "Online Hizmetler",
+    "Sosyal ağlar"
+  ]
+}

@@ -1,23 +1,53 @@
 [
   {
-    "slug": "deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784",
-    "url": "https://www.gsmarena.com/deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784.php",
+    "slug": "google_android_18_beta_1-news-75792",
+    "url": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
     "date": "05 December 2026",
-    "fetched_at": "2026-12-05T09:59:22.072290+00:00",
+    "fetched_at": "2026-12-05T18:40:16.522918+00:00",
     "status": "ok",
     "retries": 0,
     "last_error": "",
-    "content_hash": "42a2898562517754608e1b767817412578a6697620003f10afe6640469b5f32c"
+    "content_hash": "1228ba2abcb7f1becfae38908d702e9fc092ea7487d27b20d1d8f9602f87daba"
   },
   {
-    "slug": "oppo_find_x10_olive_green_uk_launch_date-news-75791",
-    "url": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php",
+    "slug": "whatsapp_third_party_group_chats_europe-news-75793",
+    "url": "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php",
     "date": "05 December 2026",
-    "fetched_at": "2026-12-05T09:58:57.884705+00:00",
+    "fetched_at": "2026-12-05T18:39:39.726365+00:00",
     "status": "ok",
     "retries": 0,
     "last_error": "",
-    "content_hash": "4ae30d4b3f37cc6be0d0b20724479c1809a53203fbe55e34f67511c429befd50"
+    "content_hash": "6d43b87c25243df33787a84ee6d756468bba99a09bd648a87908e4c5c3a0ca3f"
+  },
+  {
+    "slug": "deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783",
+    "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php",
+    "date": "05 December 2026",
+    "fetched_at": "2026-12-05T18:39:19.991192+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "fd5d5a7548d0ddc8bcbfe9e26ef5ba18ed0ed4b4cb889af5c9fe16372b7b8849"
+  },
+  {
+    "content_hash": "42a2898562517754608e1b767817412578a6697620003f10afe6640469b5f32c",
+    "date": "05 December 2026",
+    "fetched_at": "2026-12-05T09:59:22.072290+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784.php"
+  },
+  {
+    "content_hash": "4ae30d4b3f37cc6be0d0b20724479c1809a53203fbe55e34f67511c429befd50",
+    "date": "05 December 2026",
+    "fetched_at": "2026-12-05T09:58:57.884705+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "oppo_find_x10_olive_green_uk_launch_date-news-75791",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php"
   },
   {
     "content_hash": "ff3268c1189a5796c720a2f81d7684ef659d686a11c2c656ee6acc94ee7449ff",

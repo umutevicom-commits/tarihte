@@ -10439,6 +10439,16 @@
     "status": "ok",
     "url": "https://www.gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php"
   },
+  "75783": {
+    "content_hash": "fd5d5a7548d0ddc8bcbfe9e26ef5ba18ed0ed4b4cb889af5c9fe16372b7b8849",
+    "date": "05 December 2026",
+    "fetched_at": "2026-12-05T18:39:19.991192+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php"
+  },
   "75784": {
     "content_hash": "42a2898562517754608e1b767817412578a6697620003f10afe6640469b5f32c",
     "date": "05 December 2026",
@@ -10458,5 +10468,25 @@
     "slug": "oppo_find_x10_olive_green_uk_launch_date-news-75791",
     "status": "ok",
     "url": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php"
+  },
+  "75792": {
+    "content_hash": "1228ba2abcb7f1becfae38908d702e9fc092ea7487d27b20d1d8f9602f87daba",
+    "date": "05 December 2026",
+    "fetched_at": "2026-12-05T18:40:16.522918+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "google_android_18_beta_1-news-75792",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php"
+  },
+  "75793": {
+    "content_hash": "6d43b87c25243df33787a84ee6d756468bba99a09bd648a87908e4c5c3a0ca3f",
+    "date": "05 December 2026",
+    "fetched_at": "2026-12-05T18:39:39.726365+00:00",
+    "last_error": "",
+    "retries": 0,
+    "slug": "whatsapp_third_party_group_chats_europe-news-75793",
+    "status": "ok",
+    "url": "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php"
   }
 }

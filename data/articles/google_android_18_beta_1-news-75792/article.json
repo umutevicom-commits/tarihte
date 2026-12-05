@@ -1,0 +1,59 @@
+{
+  "url": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
+  "slug": "google_android_18_beta_1-news-75792",
+  "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
+  "news_id": "75792",
+  "date": "05 December 2026",
+  "author": "Sagar",
+  "tags": [
+    "Featured",
+    "Google",
+    "Android",
+    "Announcement"
+  ],
+  "body_paragraphs": [
+    "Google took everyone by surprise by announcing the release of Android 18 Beta 1, internally codenamed \"daifuku.\"",
+    "Google says this build kicks off its bi-weekly Android 18 Beta release cycle, running in parallel with the conclusion of the Android 17 QPR3 Beta program. The company will be \"moving quickly\" from this Beta to its Platform Stability milestone, targeted for February 2027.",
+    "Google plans to release Android 18 updates in a series of quarterly releases, with the Q2 2027 release as the only one introducing planned app-breaking behavior changes.",
+    "With Android 18, Google is bringing per-process soft memory limits that apply when an app process runs a service with no visible UI. This would be especially useful on devices with 4GB to 8GB of RAM.",
+    "It also offers customizable navigation options in the embedded Photo Picker, with support for on-the-fly HEIF/HEIC-to-JPEG conversion. Converted copies preserve EXIF data.",
+    "Android 18 Beta 1 also adds a new private DNS interface, expanded lock screen app shortcut compatibility, and notification badges with numbered counts. However, these aren't enabled by default.",
+    "You can read Google's detailed post here to learn more about Android 18 Beta 1.",
+    "If you own the Pixel 7 or a newer model, you can try Android 18 Beta 1 by enrolling in the Android Beta Program. Android 18's factory images and OTAs for eligible Pixel devices can be downloaded from here and here.",
+    "If you don't have an eligible Pixel device, you can use the 64-bit system images with the Android Emulator in Android Studio. You can find more details about it here."
+  ],
+  "images": [
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/google_android_18_beta_1-news-75792/immaculate_001.jpg",
+      "alt": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices"
+    },
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/google_android_18_beta_1-news-75792/immaculate_002.jpg",
+      "alt": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices"
+    },
+    {
+      "url": "https://umutevicom-commits.github.io/tarihte/data/images/google_android_18_beta_1-news-75792/immaculate_003.jpg",
+      "alt": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices"
+    }
+  ],
+  "videos": [],
+  "fetched_at": "2026-12-05T18:40:16.522918+00:00",
+  "title_tr": "Noel erken geldi: Google, Android 18 Beta 1'i duyurdu ve bu sürüm hâlihazırda Pixel cihazlar için mevcut",
+  "body_paragraphs_tr": [
+    "Google, dahili kod adı \"daifuku\" olan Android 18 Beta 1'in piyasaya sürüleceğini duyurarak herkesi şaşırttı.",
+    "Google, bu sürümün, Android 17 QPR3 Beta programının sona ermesiyle paralel olarak yürütülen iki haftalık Android 18 Beta sürüm döngüsünü başlattığını söylüyor. Şirket, bu Betadan Şubat 2027'de hedeflenen Platform Kararlılığı kilometre taşına \"hızlı bir şekilde\" geçecektir.",
+    "Google, Android 18 güncellemelerini bir dizi üç aylık sürümle yayımlamayı planlıyor. Bunlardan yalnızca 2027'nin ikinci çeyreğinde yayımlanacak olan sürümde, uygulamaları bozan davranış değişiklikleri yapılması planlanıyor.",
+    "Google, Android 18 ile bir uygulama süreci görünür bir kullanıcı arayüzü olmadan bir hizmeti çalıştırdığında geçerli olan süreç başına esnek bellek sınırlarını getiriyor. Bu, özellikle 4 GB ila 8 GB RAM'e sahip cihazlarda faydalı olacaktır.",
+    "Ayrıca, yerleşik Fotoğraf Seçicide özelleştirilebilir gezinme seçenekleri sunar ve anında HEIF/HEIC'den JPEG'e dönüştürmeyi destekler. Dönüştürülen kopyalar EXIF verilerini korur.",
+    "Android 18 Beta 1 ayrıca yeni bir özel DNS arayüzü, genişletilmiş kilit ekranı uygulama kısayolu uyumluluğu ve numaralı sayımlarla bildirim rozetleri ekliyor. Ancak bunlar varsayılan olarak etkin değildir.",
+    "Android 18 Beta 1 hakkında daha fazla bilgi edinmek için Google'ın ayrıntılı gönderisini buradan okuyabilirsiniz.",
+    "Pixel 7 veya daha yeni bir modele sahipseniz Android Beta Programına kaydolarak Android 18 Beta 1'i deneyebilirsiniz. Android 18'in fabrika görüntüleri ve uygun Pixel cihazları için OTA'lar buradan ve buradan indirilebilir.",
+    "Uygun bir Pixel cihazınız yoksa Android Studio'daki Android Emülatörü ile 64 bit sistem görüntülerini kullanabilirsiniz. Bu konuda daha fazla ayrıntıyı burada bulabilirsiniz."
+  ],
+  "tags_tr": [
+    "Öne Çıkanlar",
+    "Google",
+    "Android",
+    "İlan"
+  ]
+}
